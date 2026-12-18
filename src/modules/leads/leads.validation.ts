@@ -16,6 +16,8 @@ export const createLeadSchema = Joi.object({
   empresa: optionalText(200),
   mensagem: optionalText(5000),
   servico_interesse: optionalText(200),
+  // Origem da captação (ex.: newsletter_home). Aceito e ignorado na persistência.
+  origem: optionalText(100),
 });
 
 export const listLeadsQuerySchema = Joi.object({
